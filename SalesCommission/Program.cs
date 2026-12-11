@@ -73,6 +73,20 @@ if (isValid)
         performanceBonus = 2000m;
     }
     decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
+        string performanceStatus = "Needs Improvement";
+    if (achievement >= 150)
+    {
+        performanceStatus = "Outstanding";
+    }
+    else if (achievement >= 100)
+    {
+        performanceStatus = "Target Achieved";
+    }
+    else if (achievement >= 50)
+    {
+        performanceStatus = "Below Target";
+    }
+    Console.WriteLine($"Performance Status    : {performanceStatus}");
 
     Console.WriteLine("MONTHLY SALES COMPENSATION REPORT");
     Console.WriteLine("==================================================");
