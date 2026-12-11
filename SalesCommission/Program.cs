@@ -56,9 +56,26 @@ if (isValid)
     }
     decimal originalCommission = netSales * commissionRate;
 
+    decimal returnRate = returnedValue / grossSales * 100;
+    decimal commissionDeduction = 0m;
+    if (returnRate > 10)
+    {
+        commissionDeduction = originalCommission * 0.5m;
+    }
+    decimal finalCommission = originalCommission - commissionDeduction;
+
     // ========== REPORT ==========
-    Console.WriteLine(employeeName);
-    Console.WriteLine(netSales);
+    Console.WriteLine("==================================================");
+    Console.WriteLine("SALES REPORT");
+    Console.WriteLine("==================================================");
+    Console.WriteLine($"Employee Name         : {employeeName}");
+    Console.WriteLine($"Basic Salary          : {basicSalary:N2} EGP");
+    Console.WriteLine("--------------------------------------------------");
+    Console.WriteLine($"Gross Sales           : {grossSales:N2} EGP");
+    Console.WriteLine($"Returned Products     : {returnedValue:N2} EGP");
+    Console.WriteLine($"Net Sales             : {netSales:N2} EGP");
+    Console.WriteLine($"Monthly Target        : {monthlyTarget:N2} EGP");
+    Console.WriteLine($"Target Achievement    : {achievement:N2}%");
 }
 else
 {
