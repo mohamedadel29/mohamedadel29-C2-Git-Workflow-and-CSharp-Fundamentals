@@ -70,7 +70,7 @@ if (isValid)
     decimal performanceBonus = 0m;
     if (achievement >= 150 && returnRate <= 5)
     {
-        performanceBonus = 3000m;
+        performanceBonus = 2000m;
     }
     decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
         string performanceStatus = "Needs Improvement";
