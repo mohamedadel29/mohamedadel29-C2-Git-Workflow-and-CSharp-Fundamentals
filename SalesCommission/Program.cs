@@ -74,7 +74,7 @@ if (isValid)
     }
     decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
 
-    // ========== MONTHLY COMPENSATION REPORT ==========
+    Console.WriteLine("MONTHLY SALES COMPENSATION REPORT");
     Console.WriteLine("==================================================");
     Console.WriteLine("SALES REPORT");
     Console.WriteLine("==================================================");
